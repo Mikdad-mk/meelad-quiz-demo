@@ -1,0 +1,15 @@
+# Environment Variables for Meelad Quiz
+
+# Database Configuration
+MONGODB_URI=mongodb://localhost:27017/meelad-quiz
+# For MongoDB Atlas, use: mongodb+srv://username:password@cluster.mongodb.net/meelad-quiz
+
+# JWT Secret (IMPORTANT: Change this in production!)
+JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
+
+# Admin Credentials (Change these for security!)
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=admin123
+
+# Production Settings
+NODE_ENV=development
